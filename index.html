@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ATELIER DE L'ÉTHER - 静寂なラグジュアリーと洗練されたシルエット。現代の知識人のためのミニマルなアパレルコレクション。">
+    <title>ATELIER DE L'ÉTHER | アトリエ ドゥ レーテル</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Notification Bar -->
+    <div class="notification-bar">
+        <p>無料配送キャンペーン実施中 &mdash; 全てのご注文を対象に</p>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <nav class="nav-left">
+                <a href="#collections" class="nav-link">Shop</a>
+                <a href="#concept" class="nav-link">Concept</a>
+                <a href="#lookbook" class="nav-link">Lookbook</a>
+            </nav>
+
+            <div class="logo-container">
+                <a href="#" class="brand-logo">ATELIER DE L'ÉTHER</a>
+            </div>
+
+            <div class="nav-right">
+                <button class="nav-icon-btn" id="search-btn" aria-label="検索">
+                    <i data-lucide="search"></i>
+                </button>
+                <button class="nav-icon-btn" id="cart-toggle-btn" aria-label="ショッピングバッグ">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-badge" id="cart-badge-count">0</span>
+                </button>
+                <button class="nav-icon-btn" id="menu-toggle-btn" aria-label="メニュー">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Menu Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-menu">
+        <div class="mobile-nav-content">
+            <button class="close-btn" id="close-menu-btn" aria-label="閉じる">
+                <i data-lucide="x"></i>
+            </button>
+            <nav class="mobile-links">
+                <a href="#collections" class="mobile-link">Shop All</a>
+                <a href="#concept" class="mobile-link">Our Philosophy</a>
+                <a href="#lookbook" class="mobile-link">Lookbook</a>
+                <a href="#newsletter" class="mobile-link">Newsletter</a>
+            </nav>
+            <div class="mobile-footer">
+                <p>&copy; 2026 ATELIER DE L'ÉTHER</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <button class="close-btn" id="close-search-btn" aria-label="閉じる">
+            <i data-lucide="x"></i>
+        </button>
+        <div class="search-container">
+            <form id="search-form" onsubmit="event.preventDefault();">
+                <input type="text" placeholder="キーワードを入力してください..." class="search-input" id="search-input">
+                <button type="submit" class="search-submit-btn"><i data-lucide="arrow-right"></i></button>
+            </form>
+            <div class="popular-searches">
+                <span>注目のキーワード:</span>
+                <a href="#" class="search-tag">Trench Coat</a>
+                <a href="#" class="search-tag">Linen</a>
+                <a href="#" class="search-tag">Leather Bag</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-image-wrapper">
+            <img src="assets/hero_editorial.png" alt="ATELIER DE L'ÉTHER Collection 01" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-subtitle">COLLECTION 01 / ARCHITECTURE MINIMALE</span>
+            <h1 class="hero-title">静寂が織りなす、美的本質</h1>
+            <p class="hero-description">過度な装飾を削ぎ落とし、輪郭と素材の持つ美しさを極限まで引き出した新しいシルエット。</p>
+            <a href="#collections" class="btn btn-primary">コレクションを見る</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL DOWN</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Brand Philosophy Section -->
+    <section class="concept-section" id="concept">
+        <div class="container">
+            <div class="concept-grid">
+                <div class="concept-text-col">
+                    <span class="section-tag">THE PHILOSOPHY</span>
+                    <h2 class="concept-heading">静かな存在感を放つ、タイムレスな対話。</h2>
+                    <p class="concept-body">
+                        ATELIER DE L'ÉTHER（アトリエ ドゥ レーテル）は、トレンドのサイクルから解き放たれた、永続的なワードローブを提案します。
+                    </p>
+                    <p class="concept-body">
+                        私たちのデザインは、建築的な直線と有機的な曲線の調和から生まれます。厳選された天然素材、繊細な手仕事、 tender で温かみのあるニュートラルなトーン、そして余白を感じさせるシルエット。身に纏う人の個性に静かに寄り添い、時間の経過とともに美しさを増していく衣服。それこそが私たちが追求するラグジュアリーです。
+                    </p>
+                </div>
+                <div class="concept-stat-col">
+                    <div class="stat-card">
+                        <span class="stat-number">01</span>
+                        <span class="stat-label">Organic & Natural Materials</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">02</span>
+                        <span class="stat-label">Architectural Tailoring</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">03</span>
+                        <span class="stat-label">Ethical Craftsmanship</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Collections Section -->
+    <section class="collections-section" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-tag">COLLECTIONS</span>
+                    <h2 class="section-title">THE ESSENTIALS</h2>
+                </div>
+                <!-- Categories Filter -->
+                <div class="category-filters">
+                    <button class="filter-btn active" data-category="all">All Items</button>
+                    <button class="filter-btn" data-category="outerwear">Outerwear</button>
+                    <button class="filter-btn" data-category="shirts">Shirts</button>
+                    <button class="filter-btn" data-category="shoes">Shoes</button>
+                    <button class="filter-btn" data-category="accessories">Accessories</button>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="product-grid-container">
+                <!-- Products will be generated dynamically by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook Section -->
+    <section class="lookbook-section" id="lookbook">
+        <div class="lookbook-container">
+            <div class="lookbook-header">
+                <span class="section-tag">EDITORIAL LOOK</span>
+                <h2 class="lookbook-title">L'ÉTHER LOOKBOOK</h2>
+                <p class="lookbook-subtitle">光と影、そして空間との調和。</p>
+            </div>
+            
+            <div class="lookbook-slider-wrapper">
+                <div class="lookbook-slider">
+                    <!-- Lookbook Card 1 -->
+                    <div class="lookbook-card">
+                        <div class="lookbook-img-box">
+                            <img src="assets/product_coat.png" alt="Lookbook 1">
+                        </div>
+                        <div class="lookbook-meta">
+                            <span class="look-num">LOOK 01</span>
+                            <h3 class="look-title">ドレープと構築の境界</h3>
+                            <p class="look-desc">上質なウールブレンドのドレープトレンチコート。歩くたびに流麗なシルエットを描きます。</p>
+                        </div>
+                    </div>
+                    <!-- Lookbook Card 2 -->
+                    <div class="lookbook-card">
+                        <div class="lookbook-img-box">
+                            <img src="assets/product_shirt.png" alt="Lookbook 2">
+                        </div>
+                        <div class="lookbook-meta">
+                            <span class="look-num">LOOK 02</span>
+                            <h3 class="look-title">白の純粋性</h3>
+                            <p class="look-desc">オーガニックリネンのシャツ。自然体でありながら、洗練された品格を宿します。</p>
+                        </div>
+                    </div>
+                    <!-- Lookbook Card 3 -->
+                    <div class="lookbook-card">
+                        <div class="lookbook-img-box">
+                            <img src="assets/product_bag.png" alt="Lookbook 3">
+                        </div>
+                        <div class="lookbook-meta">
+                            <span class="look-num">LOOK 03</span>
+                            <h3 class="look-title">機能的彫刻</h3>
+                            <p class="look-desc">一切の無駄を省いた本革のショルダーバッグ。構築的な美しさと日常の機能性を追求。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section" id="newsletter">
+        <div class="container">
+            <div class="newsletter-card">
+                <span class="section-tag">MEMBERSHIP</span>
+                <h2 class="newsletter-title">JOURNAL SUBSCRIPTION</h2>
+                <p class="newsletter-desc">新コレクションの先行予約、限定イベントの招待、アトリエからお届けするクリエイティブジャーナルをご購読いただけます。</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <div class="form-group">
+                        <input type="email" placeholder="メールアドレスを入力してください" class="newsletter-input" required id="newsletter-email">
+                        <button type="submit" class="newsletter-btn">SUBSCRIBE</button>
+                    </div>
+                </form>
+                <div class="newsletter-success-msg" id="newsletter-success">
+                    <i data-lucide="check-circle" class="success-icon"></i>
+                    <p>ご購読ありがとうございます。アトリエからのメールをお待ちください。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <span class="footer-logo">ATELIER DE L'ÉTHER</span>
+                    <p class="footer-brand-desc">伝統的クラフトマンシップと現代的アプローチが交差する、静寂のラグジュアリー。</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">SHOPPING</h4>
+                    <ul class="footer-links">
+                        <li><a href="#collections">All Items</a></li>
+                        <li><a href="#collections">New Arrivals</a></li>
+                        <li><a href="#collections">Outerwear</a></li>
+                        <li><a href="#collections">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">ABOUT US</h4>
+                    <ul class="footer-links">
+                        <li><a href="#concept">Our Philosophy</a></li>
+                        <li><a href="#">Atelier Journal</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Stores</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">CUSTOMER SERVICE</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 ATELIER DE L'ÉTHER. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Pinterest"><i data-lucide="info"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer (Right Slide In) -->
+    <div class="cart-drawer-overlay" id="cart-drawer">
+        <div class="cart-drawer">
+            <div class="cart-drawer-header">
+                <h3 class="cart-drawer-title">Shopping Bag (<span id="cart-drawer-count">0</span>)</h3>
+                <button class="close-btn" id="close-cart-btn" aria-label="閉じる">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <!-- Cart Items Container -->
+            <div class="cart-drawer-body" id="cart-items-container">
+                <!-- Dynamically generated by JS -->
+                <div class="cart-empty-message">
+                    <i data-lucide="shopping-bag" class="empty-icon"></i>
+                    <p>ショッピングバッグは空です。</p>
+                    <a href="#collections" class="btn btn-outline" id="cart-continue-shopping">買い物を続ける</a>
+                </div>
+            </div>
+
+            <!-- Cart Footer -->
+            <div class="cart-drawer-footer" id="cart-footer">
+                <div class="cart-summary-row">
+                    <span>Subtotal (小計)</span>
+                    <span class="cart-subtotal-price" id="cart-subtotal">¥0</span>
+                </div>
+                <p class="cart-tax-info">配送料・手数料は決済時に計算されます。</p>
+                <button class="btn btn-primary btn-block" id="checkout-btn">決済へ進む</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Quick View Modal -->
+    <div class="modal-overlay" id="product-modal">
+        <div class="modal-content">
+            <button class="close-btn modal-close-btn" id="close-modal-btn" aria-label="閉じる">
+                <i data-lucide="x"></i>
+            </button>
+            
+            <div class="modal-grid">
+                <div class="modal-img-col">
+                    <img src="" alt="" id="modal-product-img" class="modal-product-image">
+                </div>
+                <div class="modal-info-col">
+                    <span class="modal-tag" id="modal-product-category">OUTERWEAR</span>
+                    <h2 class="modal-title" id="modal-product-name">L'Imperméable Trench</h2>
+                    <span class="modal-price" id="modal-product-price">¥89,000</span>
+                    
+                    <p class="modal-description" id="modal-product-desc">
+                        上質なピュアウールを贅沢に使用したドレープトレンチコート。優雅なオーバーサイズシルエットでありながら、構築的なショルダーラインがモダンな緊張感を生み出します。
+                    </p>
+
+                    <!-- Selection Details -->
+                    <div class="product-options">
+                        <div class="option-group">
+                            <span class="option-label">COLOR: <span class="option-value-text" id="color-val">Ecru</span></span>
+                            <div class="color-swatches">
+                                <button class="color-swatch active" style="background-color: #E6DFD5;" title="Ecru"></button>
+                                <button class="color-swatch" style="background-color: #1A1A1A;" title="Noir"></button>
+                            </div>
+                        </div>
+
+                        <div class="option-group">
+                            <span class="option-label">SIZE: <span class="option-value-text" id="size-val">M</span></span>
+                            <div class="size-selectors">
+                                <button class="size-btn" data-size="S">S</button>
+                                <button class="size-btn active" data-size="M">M</button>
+                                <button class="size-btn" data-size="L">L</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="modal-actions">
+                        <button class="btn btn-primary btn-block" id="modal-add-to-cart-btn">ADD TO BAG</button>
+                    </div>
+
+                    <!-- Details Accordion -->
+                    <div class="details-accordion">
+                        <div class="accordion-item">
+                            <button class="accordion-header">
+                                <span>MATERIALS & CARE</span>
+                                <i data-lucide="chevron-down" class="accordion-icon"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>表地：オーガニックウール 85%、ポリアミド 15%<br>裏地：ビスコース 100%<br>ドライクリーニングのみ。アイロンは低温であて布をしてください。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+</body>
+</html>
